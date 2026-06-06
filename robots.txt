@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /member/
+
+Sitemap: https://ihsalibrary.page.gd/sitemap.xml

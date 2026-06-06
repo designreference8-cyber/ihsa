@@ -1,0 +1,46 @@
+# Database credentials or environments
+.env
+.env.local
+
+# Logs and debug files
+*.log
+**/*.log
+debug_*_dump.txt
+
+# Local backups
+index_backup.php
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Flutter/Dart build files
+.dart_tool/
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/library_member_app.iml
+
+# IDEs and OS files
+.idea/
+**/.idea/
+.vscode/
+**/.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Electron build output
+**/dist/
+**/out/
+
+# Scratch directory
+scratch/
